@@ -1,0 +1,48 @@
+{
+  "layers": [
+    {
+      "id": "layer_dot",
+      "name": "Dot",
+      "type": "Circle",
+      "attrs": {
+        "size": {
+          "x": 120,
+          "y": 120
+        },
+        "fill": {
+          "enabled": true
+        }
+      },
+      "keyframes": {
+        "pos.x": [
+          {
+            "frame": 0,
+            "value": -400
+          },
+          {
+            "frame": 60,
+            "value": 400
+          }
+        ],
+        "scale": [
+          {
+            "frame": 0,
+            "value": 100
+          },
+          {
+            "frame": 30,
+            "value": 125
+          },
+          {
+            "frame": 60,
+            "value": 100
+          }
+        ]
+      }
+    }
+  ],
+  "connections": [],
+  "manualConfirm": {
+    "c1_easing_inspection": true
+  }
+}

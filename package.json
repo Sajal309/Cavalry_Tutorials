@@ -1,0 +1,23 @@
+{
+  "name": "cavalry_tutorials",
+  "version": "1.0.0",
+  "description": "Cavalry Tutor Panel is a Script UI based, dockable in-app tutorial assistant for Cavalry. It guides users step-by-step, validates real scene state, and unlocks progress like a puzzle workflow.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Use npm run test:unit\" && exit 1",
+    "test:unit": "node tests/unit/validationEngine.test.js && node tests/unit/targetResolver.test.js && node tests/unit/progressStore.test.js",
+    "mock:run": "node tools/mockRunner.js --tutorial tutorials/samples/bouncy_dot_v1.json --scene-dir mock-scenes/bouncy_dot_v1",
+    "build:panel": "esbuild src/index.js --bundle --format=iife --platform=browser --global-name=CavalryTutorPanel --outfile=dist/CavalryTutorPanel.bundle.js",
+    "package:cavalry": "node tools/packageForCavalry.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "esbuild": "^0.27.3"
+  }
+}

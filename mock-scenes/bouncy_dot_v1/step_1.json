@@ -1,0 +1,20 @@
+{
+  "layers": [
+    {
+      "id": "layer_dot",
+      "name": "Dot",
+      "type": "Circle",
+      "attrs": {
+        "size": {
+          "x": 80,
+          "y": 80
+        },
+        "fill": {
+          "enabled": false
+        }
+      },
+      "keyframes": {}
+    }
+  ],
+  "connections": []
+}

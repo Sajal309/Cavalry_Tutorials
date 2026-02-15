@@ -1,0 +1,274 @@
+{
+  "id": "bouncy_dot_v1",
+  "title": "Bouncy Dot Basics",
+  "version": "1.0.0",
+  "metadata": {
+    "author": "Cavalry Team",
+    "difficulty": "beginner",
+    "estimatedMinutes": 8,
+    "tags": [
+      "animation",
+      "keyframes",
+      "starter"
+    ]
+  },
+  "settings": {
+    "allowAutoApply": true,
+    "strictMode": false
+  },
+  "steps": [
+    {
+      "id": "step_1_create_dot",
+      "title": "Create Dot",
+      "instruction": "Add an Editable Shape (Circle) layer and name it Dot.",
+      "target": {
+        "logicalId": "dot",
+        "preferredType": "editableShape",
+        "nameHints": [
+          "Dot",
+          "Bouncy Dot",
+          "Ball"
+        ]
+      },
+      "checks": [
+        {
+          "id": "c1_layer_exists",
+          "type": "layer_exists",
+          "suggestion": "Create an editable shape layer first."
+        },
+        {
+          "id": "c2_layer_type",
+          "type": "layer_type_is",
+          "expectedType": "editableShape",
+          "suggestion": "Use an editable shape (Circle) for this tutorial."
+        },
+        {
+          "id": "c3_name",
+          "type": "name_matches",
+          "allowedNames": [
+            "Dot"
+          ],
+          "threshold": 0.72,
+          "suggestion": "Rename the layer to Dot, or relink it from the panel."
+        }
+      ],
+      "hints": [
+        "Open the layer add menu and choose Circle (editable shape).",
+        "Select the new layer and rename it Dot in the inspector."
+      ],
+      "autofix": {
+        "enabled": true,
+        "actions": [
+          {
+            "type": "create_layer",
+            "layerType": "editableShape",
+            "assignToLogicalId": "dot",
+            "name": "Dot"
+          }
+        ]
+      },
+      "successMessage": "Nice work. Dot exists and is ready."
+    },
+    {
+      "id": "step_2_style_dot",
+      "title": "Style Dot",
+      "instruction": "Set Dot size to about 120 x 120 and apply a visible fill color.",
+      "target": {
+        "logicalId": "dot",
+        "preferredType": "editableShape",
+        "nameHints": [
+          "Dot"
+        ]
+      },
+      "checks": [
+        {
+          "id": "c1_size_x",
+          "type": "attr_range",
+          "attrPath": "size.x",
+          "min": 118,
+          "max": 122,
+          "suggestion": "Set width close to 120."
+        },
+        {
+          "id": "c2_size_y",
+          "type": "attr_range",
+          "attrPath": "size.y",
+          "min": 118,
+          "max": 122,
+          "suggestion": "Set height close to 120."
+        },
+        {
+          "id": "c3_fill_color",
+          "type": "attr_equals_tolerant",
+          "attrPath": "fill.enabled",
+          "expected": true,
+          "suggestion": "Enable fill color so the dot is visible."
+        }
+      ],
+      "hints": [
+        "Use the size controls in the inspector.",
+        "If fill is disabled, enable it and pick any visible color."
+      ],
+      "autofix": {
+        "enabled": true,
+        "actions": [
+          {
+            "type": "set_attr",
+            "logicalId": "dot",
+            "attrPath": "size.x",
+            "value": 120
+          },
+          {
+            "type": "set_attr",
+            "logicalId": "dot",
+            "attrPath": "size.y",
+            "value": 120
+          },
+          {
+            "type": "set_attr",
+            "logicalId": "dot",
+            "attrPath": "fill.enabled",
+            "value": true
+          }
+        ]
+      },
+      "successMessage": "Great. Dot styling is valid."
+    },
+    {
+      "id": "step_3_position_animation",
+      "title": "Position Animation",
+      "instruction": "Animate Dot position X from about -400 at frame 0 to +400 at frame 60.",
+      "target": {
+        "logicalId": "dot",
+        "preferredType": "editableShape",
+        "nameHints": [
+          "Dot"
+        ]
+      },
+      "checks": [
+        {
+          "id": "c1_key_0_exists",
+          "type": "keyframe_exists",
+          "attrPath": "pos.x",
+          "frame": 0,
+          "suggestion": "Add a keyframe at frame 0 on pos.x."
+        },
+        {
+          "id": "c2_key_0_value",
+          "type": "keyframe_value_tolerant",
+          "attrPath": "pos.x",
+          "frame": 0,
+          "expected": -400,
+          "tolerance": 10,
+          "suggestion": "Set frame 0 pos.x near -400."
+        },
+        {
+          "id": "c3_key_60_exists",
+          "type": "keyframe_exists",
+          "attrPath": "pos.x",
+          "frame": 60,
+          "suggestion": "Add a keyframe at frame 60 on pos.x."
+        },
+        {
+          "id": "c4_key_60_value",
+          "type": "keyframe_value_tolerant",
+          "attrPath": "pos.x",
+          "frame": 60,
+          "expected": 400,
+          "tolerance": 10,
+          "suggestion": "Set frame 60 pos.x near +400."
+        }
+      ],
+      "hints": [
+        "Go to frame 0, set pos.x and keyframe it.",
+        "Go to frame 60, move Dot to the right and keyframe pos.x."
+      ],
+      "autofix": {
+        "enabled": false,
+        "actions": []
+      },
+      "successMessage": "Position animation is in place."
+    },
+    {
+      "id": "step_4_scale_bounce",
+      "title": "Scale Bounce",
+      "instruction": "Create a squash-stretch bounce with scale values 100, 125, and 100 at frames 0, 30, and 60.",
+      "target": {
+        "logicalId": "dot",
+        "preferredType": "editableShape",
+        "nameHints": [
+          "Dot"
+        ]
+      },
+      "checks": [
+        {
+          "id": "c1_scale_0",
+          "type": "keyframe_value_tolerant",
+          "attrPath": "scale",
+          "frame": 0,
+          "expected": 100,
+          "tolerance": 3,
+          "suggestion": "Set scale near 100 at frame 0."
+        },
+        {
+          "id": "c2_scale_30",
+          "type": "keyframe_value_tolerant",
+          "attrPath": "scale",
+          "frame": 30,
+          "expected": 125,
+          "tolerance": 3,
+          "suggestion": "Set scale near 125 at frame 30."
+        },
+        {
+          "id": "c3_scale_60",
+          "type": "keyframe_value_tolerant",
+          "attrPath": "scale",
+          "frame": 60,
+          "expected": 100,
+          "tolerance": 3,
+          "suggestion": "Set scale near 100 at frame 60."
+        }
+      ],
+      "hints": [
+        "Add a middle keyframe at frame 30 for the bounce peak.",
+        "Use graph editor to smooth transitions after values are correct."
+      ],
+      "autofix": {
+        "enabled": false,
+        "actions": []
+      },
+      "successMessage": "Scale bounce matches expected values."
+    },
+    {
+      "id": "step_5_easing_preview",
+      "title": "Easing and Preview",
+      "instruction": "Apply non-linear easing to the animation. If easing cannot be inspected by this Cavalry version, confirm manually.",
+      "target": {
+        "logicalId": "dot",
+        "preferredType": "editableShape",
+        "nameHints": [
+          "Dot"
+        ]
+      },
+      "checks": [
+        {
+          "id": "c1_easing_inspection",
+          "type": "manual_confirm",
+          "prompt": "I previewed the bounce and confirmed easing is non-linear.",
+          "nonBlocking": true,
+          "severity": "warning",
+          "suggestion": "Use Easy Ease or custom bezier for a softer bounce."
+        }
+      ],
+      "hints": [
+        "Open interpolation controls and choose a non-linear easing.",
+        "Preview timeline and look for smoother acceleration/deceleration."
+      ],
+      "autofix": {
+        "enabled": false,
+        "actions": []
+      },
+      "successMessage": "Preview step complete. Tutorial finished."
+    }
+  ]
+}
