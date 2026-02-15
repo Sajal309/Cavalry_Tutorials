@@ -1,0 +1,405 @@
+{
+  "id": "stevenredwood_type_ripple_unrbcou0jr7_cc_by_nc_agent_v1",
+  "title": "Recreate StevenRedwood type ripple unRBcou0jr7 CC BY NC",
+  "version": "1.0.0",
+  "metadata": {
+    "author": "LangChain Agent",
+    "difficulty": "intermediate",
+    "estimatedMinutes": 24,
+    "tags": [
+      "generated",
+      "langchain",
+      "cavalry"
+    ]
+  },
+  "settings": {
+    "allowAutoApply": false,
+    "strictMode": false
+  },
+  "steps": [
+    {
+      "id": "step_1",
+      "title": "Create the comp Create a Composition",
+      "instruction": "Create the comp Create a Composition named **Type-ripple-MAIN** at **1080×1080** and **25fps**. Set Comp Background Color to **white**.",
+      "target": {
+        "logicalId": "scene_target_1",
+        "preferredType": "layer",
+        "nameHints": [
+          "Layer",
+          "Node"
+        ]
+      },
+      "checks": [
+        {
+          "id": "check_manual_1",
+          "type": "manual_confirm",
+          "prompt": "I completed this instruction in Cavalry.",
+          "nonBlocking": true,
+          "severity": "warning",
+          "suggestion": "Use the reference video and scene preview to validate this step."
+        }
+      ],
+      "hints": [
+        "Follow the instruction exactly, then preview in Cavalry.",
+        "Use the linked reference video for timing and visual match."
+      ],
+      "autofix": {
+        "enabled": false,
+        "actions": []
+      },
+      "successMessage": "Step complete."
+    },
+    {
+      "id": "step_2",
+      "title": "Build the background layer Add a",
+      "instruction": "Build the background layer Add a **Background Shape** to the comp and set its Resolution to comp resolution (1080×1080). Wire `Color Material (Fill)` → `Background Shape.material`, and `Visibility Curve` → `Background Shape.on`.",
+      "target": {
+        "logicalId": "scene_target_2",
+        "preferredType": "layer",
+        "nameHints": [
+          "Layer",
+          "Node"
+        ]
+      },
+      "checks": [
+        {
+          "id": "check_manual_2",
+          "type": "manual_confirm",
+          "prompt": "I completed this instruction in Cavalry.",
+          "nonBlocking": true,
+          "severity": "warning",
+          "suggestion": "Use the reference video and scene preview to validate this step."
+        }
+      ],
+      "hints": [
+        "Follow the instruction exactly, then preview in Cavalry.",
+        "Use the linked reference video for timing and visual match."
+      ],
+      "autofix": {
+        "enabled": false,
+        "actions": []
+      },
+      "successMessage": "Step complete."
+    },
+    {
+      "id": "step_3",
+      "title": "Build the capsule “dot” source Add",
+      "instruction": "Build the capsule “dot” source Add a **Capsule** (radius **50×25**) and feed it into a **Basic Shape** generator. Wire `Capsule → Basic Shape.generator`, `Color Material (Fill 2) → Basic Shape.material`, and `Visibility Curve → Basic Shape.on`.",
+      "target": {
+        "logicalId": "scene_target_3",
+        "preferredType": "layer",
+        "nameHints": [
+          "Layer",
+          "Node"
+        ]
+      },
+      "checks": [
+        {
+          "id": "check_manual_3",
+          "type": "manual_confirm",
+          "prompt": "I completed this instruction in Cavalry.",
+          "nonBlocking": true,
+          "severity": "warning",
+          "suggestion": "Use the reference video and scene preview to validate this step."
+        }
+      ],
+      "hints": [
+        "Follow the instruction exactly, then preview in Cavalry.",
+        "Use the linked reference video for timing and visual match."
+      ],
+      "autofix": {
+        "enabled": false,
+        "actions": []
+      },
+      "successMessage": "Step complete."
+    },
+    {
+      "id": "step_4",
+      "title": "Create the circle-based duplicator (hidden emitter)",
+      "instruction": "Create the circle-based duplicator (hidden emitter) Add **Duplicator** (name it like the JSON’s “Duplicator”) with Position **(-139.7648, 20.9647)**, Scale **0.05**, Shape Position **(0, 574)**, Shape Rotation **423°**, Shape Scale **2**. Wire `Circle Distribution → Duplicator.generator`, `Basic Shape → Duplicator.shapes[0]`, and `Visibility Curve → Duplicator.on`.",
+      "target": {
+        "logicalId": "scene_target_4",
+        "preferredType": "layer",
+        "nameHints": [
+          "Layer",
+          "Node"
+        ]
+      },
+      "checks": [
+        {
+          "id": "check_manual_4",
+          "type": "manual_confirm",
+          "prompt": "I completed this instruction in Cavalry.",
+          "nonBlocking": true,
+          "severity": "warning",
+          "suggestion": "Use the reference video and scene preview to validate this step."
+        }
+      ],
+      "hints": [
+        "Follow the instruction exactly, then preview in Cavalry.",
+        "Use the linked reference video for timing and visual match."
+      ],
+      "autofix": {
+        "enabled": false,
+        "actions": []
+      },
+      "successMessage": "Step complete."
+    },
+    {
+      "id": "step_5",
+      "title": "Add the stagger/frame chain that drives",
+      "instruction": "Add the stagger/frame chain that drives that duplicator Create `Frame [Offset]`, `Stagger [Shape Position.Y]`, and `Stagger 2 [Shape Rotation]`. Wire `Comp.fps → Frame.fps`, `Comp.time → Frame.time`, `Stagger 4 [Offset] → Frame.offset`, `Frame → Stagger 2.offset`, `Stagger [Shape Position.Y] → Duplicator.shapePosition.y`, and `Stagger 2 [Shape Rotation] → Duplicator.shapeRotation`. <node>Frame → Stagger(Offset) → Stagger(Rotation) → Duplicator</node>",
+      "target": {
+        "logicalId": "scene_target_5",
+        "preferredType": "layer",
+        "nameHints": [
+          "Layer",
+          "Node"
+        ]
+      },
+      "checks": [
+        {
+          "id": "check_manual_5",
+          "type": "manual_confirm",
+          "prompt": "I completed this instruction in Cavalry.",
+          "nonBlocking": true,
+          "severity": "warning",
+          "suggestion": "Use the reference video and scene preview to validate this step."
+        }
+      ],
+      "hints": [
+        "Follow the instruction exactly, then preview in Cavalry.",
+        "Use the linked reference video for timing and visual match."
+      ],
+      "autofix": {
+        "enabled": false,
+        "actions": []
+      },
+      "successMessage": "Step complete."
+    },
+    {
+      "id": "step_6",
+      "title": "Convert the circle duplicator into a",
+      "instruction": "Convert the circle duplicator into a path driver for the type Add a **Path Distribution** and wire `Duplicator (circle emitter) → Path Distribution.inputShape`. Keep Path Distribution Count **3000** and Mode **0** (as in JSON).",
+      "target": {
+        "logicalId": "scene_target_6",
+        "preferredType": "layer",
+        "nameHints": [
+          "Layer",
+          "Node"
+        ]
+      },
+      "checks": [
+        {
+          "id": "check_manual_6",
+          "type": "manual_confirm",
+          "prompt": "I completed this instruction in Cavalry.",
+          "nonBlocking": true,
+          "severity": "warning",
+          "suggestion": "Use the reference video and scene preview to validate this step."
+        }
+      ],
+      "hints": [
+        "Follow the instruction exactly, then preview in Cavalry.",
+        "Use the linked reference video for timing and visual match."
+      ],
+      "autofix": {
+        "enabled": false,
+        "actions": []
+      },
+      "successMessage": "Step complete."
+    },
+    {
+      "id": "step_7",
+      "title": "Create the 1/2/3 text sources Add",
+      "instruction": "Create the 1/2/3 text sources Add three **Text Shape** nodes with font **Source Code Pro Regular**, size **27**, text values **\"1\"**, **\"2\"**, **\"3\"**; set “2” Scale **0.5**, “1” Scale **0.5**, and “3” Position **(4.6588, 27.9529)**, “2” Position **(2.3294, 13.9765)**. Wire `Color Material (Fill 11) → \"1\".material`, `Color Material (Fill 10) → \"2\".material`, `Color Material (Fill 9 black) → \"3\".material`, and each text’s `Visibility Curve → text.on`.",
+      "target": {
+        "logicalId": "scene_target_7",
+        "preferredType": "layer",
+        "nameHints": [
+          "Layer",
+          "Node"
+        ]
+      },
+      "checks": [
+        {
+          "id": "check_manual_7",
+          "type": "manual_confirm",
+          "prompt": "I completed this instruction in Cavalry.",
+          "nonBlocking": true,
+          "severity": "warning",
+          "suggestion": "Use the reference video and scene preview to validate this step."
+        }
+      ],
+      "hints": [
+        "Follow the instruction exactly, then preview in Cavalry.",
+        "Use the linked reference video for timing and visual match."
+      ],
+      "autofix": {
+        "enabled": false,
+        "actions": []
+      },
+      "successMessage": "Step complete."
+    },
+    {
+      "id": "step_8",
+      "title": "Build the type duplicator that rides",
+      "instruction": "Build the type duplicator that rides the path Add **Duplicator 1** with Position **(270.2509, 30.5097)**, Scale **1.97**, Shape Position **(14.5135, 0)**, Shape Rotation **-161°**, Shape Scale **0.017913**. Wire `Path Distribution → Duplicator 1.generator`, `Text \"3\" → Duplicator 1.shapes[0]`, `Text \"2\" → Duplicator 1.shapes[1]`, `Text \"1\" → Duplicator 1.shapes[2]`, and `Visibility Curve → Duplicator 1.on`.",
+      "target": {
+        "logicalId": "scene_target_8",
+        "preferredType": "layer",
+        "nameHints": [
+          "Layer",
+          "Node"
+        ]
+      },
+      "checks": [
+        {
+          "id": "check_manual_8",
+          "type": "manual_confirm",
+          "prompt": "I completed this instruction in Cavalry.",
+          "nonBlocking": true,
+          "severity": "warning",
+          "suggestion": "Use the reference video and scene preview to validate this step."
+        }
+      ],
+      "hints": [
+        "Follow the instruction exactly, then preview in Cavalry.",
+        "Use the linked reference video for timing and visual match."
+      ],
+      "autofix": {
+        "enabled": false,
+        "actions": []
+      },
+      "successMessage": "Step complete."
+    },
+    {
+      "id": "step_9",
+      "title": "Add the oscillators that create the",
+      "instruction": "Add the oscillators that create the ripple motion Add `Oscillator 2 [Shape Position.X]` (Min **-116**, Max **104**, Trig Type **1**, Stagger **49**) and `Oscillator [Shape Scale]` (Min **0**, Max **0.3**, Wave Type **2**, Stagger **49**). Wire `Comp.time → Oscillator(time)` for both, then `Oscillator 2 → Duplicator 1.shapePosition.x` and `Oscillator (Scale) → Duplicator 1.shapeScale`.",
+      "target": {
+        "logicalId": "scene_target_9",
+        "preferredType": "layer",
+        "nameHints": [
+          "Layer",
+          "Node"
+        ]
+      },
+      "checks": [
+        {
+          "id": "check_manual_9",
+          "type": "manual_confirm",
+          "prompt": "I completed this instruction in Cavalry.",
+          "nonBlocking": true,
+          "severity": "warning",
+          "suggestion": "Use the reference video and scene preview to validate this step."
+        }
+      ],
+      "hints": [
+        "Follow the instruction exactly, then preview in Cavalry.",
+        "Use the linked reference video for timing and visual match."
+      ],
+      "autofix": {
+        "enabled": false,
+        "actions": []
+      },
+      "successMessage": "Step complete."
+    },
+    {
+      "id": "step_10",
+      "title": "Add voxelize distribution driven by comp",
+      "instruction": "Add voxelize distribution driven by comp resolution Add **Voxelize** and wire `Duplicator (circle emitter) → Voxelize.inputShape` and `Comp.resolution → Voxelize.resolution`. (Its resolution is **1080×1080** in the JSON.)",
+      "target": {
+        "logicalId": "scene_target_10",
+        "preferredType": "layer",
+        "nameHints": [
+          "Layer",
+          "Node"
+        ]
+      },
+      "checks": [
+        {
+          "id": "check_manual_10",
+          "type": "manual_confirm",
+          "prompt": "I completed this instruction in Cavalry.",
+          "nonBlocking": true,
+          "severity": "warning",
+          "suggestion": "Use the reference video and scene preview to validate this step."
+        }
+      ],
+      "hints": [
+        "Follow the instruction exactly, then preview in Cavalry.",
+        "Use the linked reference video for timing and visual match."
+      ],
+      "autofix": {
+        "enabled": false,
+        "actions": []
+      },
+      "successMessage": "Step complete."
+    },
+    {
+      "id": "step_11",
+      "title": "Place nodes into the comp root",
+      "instruction": "Place nodes into the comp root in this order In **Type-ripple-MAIN**, ensure the visible stack is: **Duplicator 1**, **Duplicator (circle emitter)**, **Basic Shape**, **Background Shape**. Order matters.",
+      "target": {
+        "logicalId": "scene_target_11",
+        "preferredType": "layer",
+        "nameHints": [
+          "Layer",
+          "Node"
+        ]
+      },
+      "checks": [
+        {
+          "id": "check_manual_11",
+          "type": "manual_confirm",
+          "prompt": "I completed this instruction in Cavalry.",
+          "nonBlocking": true,
+          "severity": "warning",
+          "suggestion": "Use the reference video and scene preview to validate this step."
+        }
+      ],
+      "hints": [
+        "Follow the instruction exactly, then preview in Cavalry.",
+        "Use the linked reference video for timing and visual match."
+      ],
+      "autofix": {
+        "enabled": false,
+        "actions": []
+      },
+      "successMessage": "Step complete."
+    },
+    {
+      "id": "step_12",
+      "title": "Visibility animation For each `Visibility Curve`",
+      "instruction": "Visibility animation For each `Visibility Curve` feeding `.on`, set its two keyframes to values **1** and **-1** with **timeOffset 250** on the “-1” keyframe where present (timing beyond offsets/easing not fully specified in the provided JSON excerpt). If your preview timing differs from the reference video, keep the same curve structure and adjust only the keyframe times to match the video beats.",
+      "target": {
+        "logicalId": "scene_target_12",
+        "preferredType": "layer",
+        "nameHints": [
+          "Layer",
+          "Node"
+        ]
+      },
+      "checks": [
+        {
+          "id": "check_manual_12",
+          "type": "manual_confirm",
+          "prompt": "I completed this instruction in Cavalry.",
+          "nonBlocking": true,
+          "severity": "warning",
+          "suggestion": "Use the reference video and scene preview to validate this step."
+        }
+      ],
+      "hints": [
+        "Follow the instruction exactly, then preview in Cavalry.",
+        "Use the linked reference video for timing and visual match."
+      ],
+      "autofix": {
+        "enabled": false,
+        "actions": []
+      },
+      "successMessage": "Step complete."
+    }
+  ]
+}

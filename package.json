@@ -11,6 +11,9 @@
     "test": "echo \"Use npm run test:unit\" && exit 1",
     "test:unit": "node tests/unit/validationEngine.test.js && node tests/unit/targetResolver.test.js && node tests/unit/progressStore.test.js",
     "mock:run": "node tools/mockRunner.js --tutorial tutorials/samples/bouncy_dot_v1.json --scene-dir mock-scenes/bouncy_dot_v1",
+    "scenery:ingest": "node tools/sceneryCrawler.js",
+    "langchain:generate": "node tools/langchainGenerateTutorial.js",
+    "langchain:generate:catalog": "node tools/langchainGenerateFromCatalog.js",
     "build:panel": "esbuild src/index.js --bundle --format=iife --platform=browser --global-name=CavalryTutorPanel --outfile=dist/CavalryTutorPanel.bundle.js",
     "package:cavalry": "node tools/packageForCavalry.js"
   },
